@@ -52,6 +52,7 @@ Painel e chat usam **as mesmas funções** de `src/metrics.py`, o que garante qu
 ```
 data-pilot/
 ├── app.py                      # aplicação Streamlit (menus Painel e Chat)
+├── iniciar.bat                 # atalho Windows: instala e executa com dois cliques
 ├── src/
 │   ├── prepare_data.py         # limpeza e gravação do CSV tratado
 │   ├── metrics.py              # métricas de negócio
@@ -72,6 +73,8 @@ data-pilot/
 ## Como instalar e rodar
 
 Pré-requisito: Python 3.10 ou superior.
+
+> **Atalho no Windows:** depois de baixar o projeto, dê dois cliques em `iniciar.bat`. Ele cria o ambiente, instala as bibliotecas, pede a chave do OpenRouter na primeira execução e abre o app.
 
 ```bash
 # 1. Clonar e entrar na pasta
