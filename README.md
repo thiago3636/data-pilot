@@ -6,9 +6,9 @@ Aplicação em Python que reúne, em um só lugar, um **painel de vendas** (Stre
 
 ![Painel de vendas](docs/prints/painel.png)
 
-<!-- Após rodar o chat com a sua chave, salve um print em docs/prints/chat.png e descomente a linha abaixo:
-![Chat com os dados](docs/prints/chat.png)
--->
+![Chat respondendo com a ferramenta resumo_vendas](docs/prints/chat.png)
+
+*No chat, a pergunta "Qual foi a receita total e o ticket médio em 2025?" aciona a ferramenta `resumo_vendas` com o período de 2025 e devolve R$ 415.946,10 e R$ 389,83 — os mesmos valores do painel filtrado no mesmo período.*
 
 ---
 
@@ -62,7 +62,7 @@ data-pilot/
 ├── data/raw/sales.csv
 ├── data/processed/sales_clean.csv
 ├── tests/test_pipeline.py      # testes de limpeza, métricas, ferramentas e agente
-├── docs/prints/painel.png
+├── docs/prints/              # painel.png e chat.png
 ├── .streamlit/config.toml
 ├── .env.example
 └── requirements.txt
